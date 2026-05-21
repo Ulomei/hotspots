@@ -1,0 +1,17 @@
+pandas>=2.0.0
+numpy>=1.20.0
+xmltodict>=0.13.0
+GitPython>=3.1.0
+lizard>=1.17.0
+tree-sitter>=0.21.0
+tree-sitter-python>=0.21.0
+
+# Optional: install for additional language support
+# tree-sitter-java
+# tree-sitter-cpp
+# tree-sitter-c
+# tree-sitter-javascript
+# tree-sitter-typescript
+# tree-sitter-go
+# tree-sitter-ruby
+# tree-sitter-rust
